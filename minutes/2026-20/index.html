@@ -12,7 +12,11 @@ h1{font-size:16px;margin:0}
 a{color:#0b57d0;font-size:14px;white-space:nowrap}
 main{max-width:1000px;margin:0 auto;padding:16px}
 img{display:block;width:100%;height:auto;margin:0 auto 16px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+html.embed{scroll-snap-type:y proximity;scroll-padding-top:50px}
+html.embed main{padding:8px 0}
+html.embed img{width:auto;max-width:calc(100% - 16px);max-height:calc(100vh - 58px);margin:0 auto 8px;scroll-snap-align:start}
 </style>
+<script>if(self!==top||/embed/.test(location.search))document.documentElement.classList.add('embed')</script>
 </head>
 <body>
 <header><h1>2026-20 행정위원회 회의록 (2026. 12. 14.)</h1><a href="2026-20-minutes.pdf?v=2" download>PDF 내려받기</a></header>
